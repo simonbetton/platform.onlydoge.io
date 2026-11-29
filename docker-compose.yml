@@ -52,7 +52,7 @@ x-onlydoge-indexer-env: &onlydoge-indexer-env
 
 services:
   postgres:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     restart: unless-stopped
     # Shutdown writes a checkpoint; on slow disks that outlasts Docker's 10 s default.
     stop_grace_period: 2m
